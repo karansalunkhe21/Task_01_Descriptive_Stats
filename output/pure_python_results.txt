@@ -1,0 +1,596 @@
+================================================================================
+PURE PYTHON DESCRIPTIVE STATISTICS REPORT
+================================================================================
+Dataset:       facebook_political_ads.csv
+Encoding:      utf-8-sig
+Total rows:    246,745
+Total columns: 40
+Type rule:     Numeric/date when at least 90% of non-missing values parse successfully
+Std. dev.:     Sample standard deviation (n - 1)
+
+================================================================================
+DATASET OVERVIEW BY COLUMN
+================================================================================
+Column                            Inferred type        Missing     Missing %
+--------------------------------------------------------------------------------
+page_id                           categorical                0         0.00%
+page_name                         categorical                0         0.00%
+ad_id                             categorical                0         0.00%
+ad_creation_time                  date                       0         0.00%
+ad_delivery_start_time            date                       0         0.00%
+ad_delivery_stop_time             date                   2,159         0.87%
+bylines                           categorical            1,009         0.41%
+currency                          categorical                0         0.00%
+estimated_audience_size           categorical              579         0.23%
+impressions                       categorical                0         0.00%
+spend                             categorical                0         0.00%
+publisher_platforms               categorical                0         0.00%
+illuminating_scored_message       categorical                0         0.00%
+illuminating_mentions             categorical                0         0.00%
+illuminating_scam                 numeric                    0         0.00%
+illuminating_election_integrity_T numeric                    0         0.00%
+illuminating_msg_type_advocacy    numeric                    0         0.00%
+illuminating_msg_type_issue       numeric                    0         0.00%
+illuminating_msg_type_attack      numeric                    0         0.00%
+illuminating_msg_type_image       numeric                    0         0.00%
+illuminating_msg_type_cta         numeric                    0         0.00%
+illuminating_cta_subtype_engageme numeric                    0         0.00%
+illuminating_cta_subtype_fundrais numeric                    0         0.00%
+illuminating_cta_subtype_voting   numeric                    0         0.00%
+illuminating_topic_covid          numeric                    0         0.00%
+illuminating_topic_economy        numeric                    0         0.00%
+illuminating_topic_education      numeric                    0         0.00%
+illuminating_topic_environment    numeric                    0         0.00%
+illuminating_topic_foreign_policy numeric                    0         0.00%
+illuminating_topic_governance     numeric                    0         0.00%
+illuminating_topic_health         numeric                    0         0.00%
+illuminating_topic_immigration    numeric                    0         0.00%
+illuminating_topic_lgbtq_issues   numeric                    0         0.00%
+illuminating_topic_military       numeric                    0         0.00%
+illuminating_topic_race_and_ethni numeric                    0         0.00%
+illuminating_topic_safety         numeric                    0         0.00%
+illuminating_topic_social_and_cul numeric                    0         0.00%
+illuminating_topic_technology_and numeric                    0         0.00%
+illuminating_topic_womens_issue   numeric                    0         0.00%
+illuminating_incivility           numeric                    0         0.00%
+
+================================================================================
+DETAILED COLUMN STATISTICS
+================================================================================
+
+COLUMN: page_id
+--------------------------------------------------------------------------------
+Inferred type:               Categorical
+Count (non-null):            246,745
+Number of unique values:     4,475
+Mode:                        page_id_24413227922
+Mode frequency:              55,503
+Top 5 values by frequency:
+  1. page_id_24413227922 -> 55,503
+  2. page_id_153080620724 -> 23,988
+  3. page_id_7860876103 -> 14,822
+  4. page_id_255594894306221 -> 10,461
+  5. page_id_167251659804799 -> 9,851
+
+COLUMN: page_name
+--------------------------------------------------------------------------------
+Inferred type:               Categorical
+Count (non-null):            246,745
+Number of unique values:     4,546
+Mode:                        Kamala Harris
+Mode frequency:              55,503
+Top 5 values by frequency:
+  1. Kamala Harris -> 55,503
+  2. Donald J. Trump -> 23,988
+  3. Joe Biden -> 14,822
+  4. The Daily Scroll -> 10,461
+  5. Kamala HQ -> 7,564
+
+COLUMN: ad_id
+--------------------------------------------------------------------------------
+Inferred type:               Categorical
+Count (non-null):            246,745
+Number of unique values:     246,745
+Mode:                        0ddb025b8544e2d58e6977ad417e742a52522b3e1fc1c9d9b61c57148f8d72fc
+Mode frequency:              1
+Top 5 values by frequency:
+  1. 0ddb025b8544e2d58e6977ad417e742a52522b3e1fc1c9d9b61c57148f8d72fc -> 1
+  2. 86229868e6bde3661724fe02da93504bb4fb5da8c2550d7b7cf193c687e89fa6 -> 1
+  3. 07b5aefc27e872e971f793e49aac38496fa62e484f3928e2b6a2b6e3e08cac8d -> 1
+  4. c62978153c04116d88ead49379916855f2cb58bf788631f26f3f1fcb2962ad48 -> 1
+  5. 785e91ef18a5794565af03a6df4e7077fe1d915bfb34025019f3d42f43fcf9e8 -> 1
+
+COLUMN: ad_creation_time
+--------------------------------------------------------------------------------
+Inferred type:               Date
+Date parse match:            100.00%
+Count (non-null):            246,745
+Number of unique values:     547
+Mode:                        2024-10-27
+Mode frequency:              8,619
+Top 5 values by frequency:
+  1. 2024-10-27 -> 8,619
+  2. 2024-10-28 -> 7,356
+  3. 2024-10-26 -> 6,414
+  4. 2024-10-23 -> 5,021
+  5. 2024-10-25 -> 4,769
+
+COLUMN: ad_delivery_start_time
+--------------------------------------------------------------------------------
+Inferred type:               Date
+Date parse match:            100.00%
+Count (non-null):            246,745
+Number of unique values:     558
+Mode:                        2024-10-28
+Mode frequency:              10,089
+Top 5 values by frequency:
+  1. 2024-10-28 -> 10,089
+  2. 2024-10-27 -> 7,290
+  3. 2024-10-26 -> 6,793
+  4. 2024-10-25 -> 5,311
+  5. 2024-10-23 -> 4,598
+
+COLUMN: ad_delivery_stop_time
+--------------------------------------------------------------------------------
+Inferred type:               Date
+Date parse match:            100.00%
+Count (non-null):            244,586
+Number of unique values:     433
+Mode:                        2024-11-05
+Mode frequency:              14,222
+Top 5 values by frequency:
+  1. 2024-11-05 -> 14,222
+  2. 2024-10-27 -> 5,169
+  3. 2024-10-26 -> 4,282
+  4. 2024-10-29 -> 3,793
+  5. 2024-10-28 -> 3,447
+
+COLUMN: bylines
+--------------------------------------------------------------------------------
+Inferred type:               Categorical
+Count (non-null):            245,736
+Number of unique values:     3,786
+Mode:                        HARRIS FOR PRESIDENT
+Mode frequency:              49,788
+Top 5 values by frequency:
+  1. HARRIS FOR PRESIDENT -> 49,788
+  2. HARRIS VICTORY FUND -> 32,612
+  3. BIDEN VICTORY FUND -> 15,539
+  4. DONALD J. TRUMP FOR PRESIDENT 2024, INC. -> 15,112
+  5. Trump National Committee JFC -> 7,279
+
+COLUMN: currency
+--------------------------------------------------------------------------------
+Inferred type:               Categorical
+Count (non-null):            246,745
+Number of unique values:     18
+Mode:                        USD
+Mode frequency:              246,599
+Top 5 values by frequency:
+  1. USD -> 246,599
+  2. INR -> 63
+  3. GBP -> 17
+  4. EUR -> 11
+  5. PKR -> 8
+
+COLUMN: estimated_audience_size
+--------------------------------------------------------------------------------
+Inferred type:               Categorical
+Count (non-null):            246,166
+Number of unique values:     8
+Mode:                        {'lower_bound': '1000001'}
+Mode frequency:              100,146
+Top 5 values by frequency:
+  1. {'lower_bound': '1000001'} -> 100,146
+  2. {'lower_bound': '100001', 'upper_bound': '500000'} -> 63,129
+  3. {'lower_bound': '10001', 'upper_bound': '50000'} -> 28,953
+  4. {'lower_bound': '500001', 'upper_bound': '1000000'} -> 21,144
+  5. {'lower_bound': '50001', 'upper_bound': '100000'} -> 19,089
+
+COLUMN: impressions
+--------------------------------------------------------------------------------
+Inferred type:               Categorical
+Count (non-null):            246,745
+Number of unique values:     39
+Mode:                        {'lower_bound': '0', 'upper_bound': '999'}
+Mode frequency:              80,822
+Top 5 values by frequency:
+  1. {'lower_bound': '0', 'upper_bound': '999'} -> 80,822
+  2. {'lower_bound': '1000', 'upper_bound': '1999'} -> 21,780
+  3. {'lower_bound': '2000', 'upper_bound': '2999'} -> 13,956
+  4. {'lower_bound': '10000', 'upper_bound': '14999'} -> 13,672
+  5. {'lower_bound': '3000', 'upper_bound': '3999'} -> 9,940
+
+COLUMN: spend
+--------------------------------------------------------------------------------
+Inferred type:               Categorical
+Count (non-null):            246,745
+Number of unique values:     44
+Mode:                        {'lower_bound': '0', 'upper_bound': '99'}
+Mode frequency:              135,950
+Top 5 values by frequency:
+  1. {'lower_bound': '0', 'upper_bound': '99'} -> 135,950
+  2. {'lower_bound': '100', 'upper_bound': '199'} -> 24,593
+  3. {'lower_bound': '200', 'upper_bound': '299'} -> 13,797
+  4. {'lower_bound': '300', 'upper_bound': '399'} -> 9,095
+  5. {'lower_bound': '1000', 'upper_bound': '1499'} -> 8,911
+
+COLUMN: publisher_platforms
+--------------------------------------------------------------------------------
+Inferred type:               Categorical
+Count (non-null):            246,745
+Number of unique values:     9
+Mode:                        ['facebook', 'instagram']
+Mode frequency:              214,434
+Top 5 values by frequency:
+  1. ['facebook', 'instagram'] -> 214,434
+  2. ['facebook'] -> 23,259
+  3. ['instagram'] -> 8,395
+  4. ['facebook', 'instagram', 'audience_network', 'messenger'] -> 459
+  5. ['facebook', 'instagram', 'audience_network'] -> 79
+
+COLUMN: illuminating_scored_message
+--------------------------------------------------------------------------------
+Inferred type:               Categorical
+Count (non-null):            246,745
+Number of unique values:     37,338
+Mode:                        9b2d5b4678781e53038e91ea5324530a03f27dc1d0e5f6c9bc9d493a23be9de0
+Mode frequency:              3,046
+Top 5 values by frequency:
+  1. 9b2d5b4678781e53038e91ea5324530a03f27dc1d0e5f6c9bc9d493a23be9de0 -> 3,046
+  2. 9B2D5B4678781E53038E91EA5324530A03F27DC1D0E5F6C9BC9D493A23BE9DE0 -> 2,926
+  3. 82459467ad44f717f2089911f5210cce1ff025dc0cee03bdb2e60da827edb282 -> 947
+  4. 82459467AD44F717F2089911F5210CCE1FF025DC0CEE03BDB2E60DA827EDB282 -> 940
+  5. 3b1d236346df93fd259a23d523f6deeed9b9939158b6f34b11854ea0f97ef35d -> 683
+
+COLUMN: illuminating_mentions
+--------------------------------------------------------------------------------
+Inferred type:               Categorical
+Count (non-null):            246,745
+Number of unique values:     278
+Mode:                        []
+Mode frequency:              73,205
+Top 5 values by frequency:
+  1. [] -> 73,205
+  2. ['Donald Trump'] -> 53,182
+  3. ['Kamala Harris'] -> 31,019
+  4. ['President Trump'] -> 14,580
+  5. ['Joe Biden'] -> 14,059
+
+COLUMN: illuminating_scam
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.0716
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.2579
+Median:                      0.0000
+
+COLUMN: illuminating_election_integrity_Truth
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.0501
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.2181
+Median:                      0.0000
+
+COLUMN: illuminating_msg_type_advocacy
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.5486
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.4976
+Median:                      1.0000
+
+COLUMN: illuminating_msg_type_issue
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.3816
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.4858
+Median:                      0.0000
+
+COLUMN: illuminating_msg_type_attack
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.2719
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.4449
+Median:                      0.0000
+
+COLUMN: illuminating_msg_type_image
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.2227
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.4161
+Median:                      0.0000
+
+COLUMN: illuminating_msg_type_cta
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.5728
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.4947
+Median:                      1.0000
+
+COLUMN: illuminating_cta_subtype_engagement
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.1249
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.3306
+Median:                      0.0000
+
+COLUMN: illuminating_cta_subtype_fundraising
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.2285
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.4199
+Median:                      0.0000
+
+COLUMN: illuminating_cta_subtype_voting
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.1438
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.3509
+Median:                      0.0000
+
+COLUMN: illuminating_topic_covid
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.0249
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.1557
+Median:                      0.0000
+
+COLUMN: illuminating_topic_economy
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.1221
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.3274
+Median:                      0.0000
+
+COLUMN: illuminating_topic_education
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.0143
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.1188
+Median:                      0.0000
+
+COLUMN: illuminating_topic_environment
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.0212
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.1442
+Median:                      0.0000
+
+COLUMN: illuminating_topic_foreign_policy
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.0053
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.0724
+Median:                      0.0000
+
+COLUMN: illuminating_topic_governance
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.0256
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.1581
+Median:                      0.0000
+
+COLUMN: illuminating_topic_health
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.1092
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.3119
+Median:                      0.0000
+
+COLUMN: illuminating_topic_immigration
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.0336
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.1801
+Median:                      0.0000
+
+COLUMN: illuminating_topic_lgbtq_issues
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.0032
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.0567
+Median:                      0.0000
+
+COLUMN: illuminating_topic_military
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.0022
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.0466
+Median:                      0.0000
+
+COLUMN: illuminating_topic_race_and_ethnicity
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.0124
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.1108
+Median:                      0.0000
+
+COLUMN: illuminating_topic_safety
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.0337
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.1805
+Median:                      0.0000
+
+COLUMN: illuminating_topic_social_and_cultural
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.1058
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.3076
+Median:                      0.0000
+
+COLUMN: illuminating_topic_technology_and_privacy
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.0012
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.0340
+Median:                      0.0000
+
+COLUMN: illuminating_topic_womens_issue
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.0809
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.2727
+Median:                      0.0000
+
+COLUMN: illuminating_incivility
+--------------------------------------------------------------------------------
+Inferred type:               Numeric
+Numeric parse match:         100.00%
+Count (non-null):            246,745
+Valid numeric values used:   246,745
+Invalid values skipped:      0
+Mean:                        0.1875
+Minimum:                     0.0000
+Maximum:                     1.0000
+Standard deviation:          0.3903
+Median:                      0.0000
